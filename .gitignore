@@ -15,9 +15,9 @@ backend/*/*/__pycache__/
 backend/*.db
 
 # Environment & IDE
-.env
-.vscode/
 .idea/
 *.log
 *.ps1
 backend/models/*.pt
+config.bat
+node_modules
